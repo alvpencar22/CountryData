@@ -1,0 +1,14 @@
+tipo_registro,metrica,valor,country,name,region,population,lat,lng,independent
+resumen,total_paises,250,,,,,,,
+resumen,indep_verdadero,202,,,,,,,
+resumen,poblacion_media,31037752.44,,,,,,,
+top_10,top_10,1402112000,CN,China,Asia,1402112000,35.0,105.0,True
+top_10,top_10,1380004385,IN,India,Asia,1380004385,20.0,77.0,True
+top_10,top_10,329484123,US,United States of America,Americas,329484123,38.0,-97.0,True
+top_10,top_10,273523621,ID,Indonesia,Asia,273523621,-5.0,120.0,True
+top_10,top_10,220892331,PK,Pakistan,Asia,220892331,30.0,70.0,True
+top_10,top_10,212559409,BR,Brazil,Americas,212559409,-10.0,-55.0,True
+top_10,top_10,206139587,NG,Nigeria,Africa,206139587,10.0,8.0,True
+top_10,top_10,164689383,BD,Bangladesh,Asia,164689383,24.0,90.0,True
+top_10,top_10,144104080,RU,Russian Federation,Europe,144104080,60.0,100.0,True
+top_10,top_10,128932753,MX,Mexico,Americas,128932753,23.0,-102.0,True

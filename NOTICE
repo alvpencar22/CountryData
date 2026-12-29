@@ -1,0 +1,18 @@
+CountryData — Attribution and Licensing Notice
+=============================================
+
+Data Source Attribution
+-----------------------
+This project retrieves country data from:
+https://countries.dev/countries
+
+The source site (https://countries.dev/countries) does not declare an explicit
+license for the published dataset. Proper attribution to the original data
+source is therefore required when using, redistributing, or referencing the
+extracted data or derived reports.
+
+Code License
+------------
+No software license has been created or granted for the code in this repository
+without express approval from the repository owner. All rights remain reserved
+unless an explicit license is later added.

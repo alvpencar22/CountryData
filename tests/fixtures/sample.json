@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Afganistán",
+    "alpha2Code": "AF",
+    "region": "Asia",
+    "population": 40218234,
+    "latlng": [33, 65],
+    "independent": true
+  },
+  {
+    "name": "Afganistán (dup)",
+    "alpha2Code": "AF",
+    "region": "Asia",
+    "population": 40218234,
+    "latlng": [33, 65],
+    "independent": true
+  },
+  {
+    "name": "Inválido",
+    "alpha2Code": "ZZZ",
+    "region": "Test",
+    "population": 1,
+    "latlng": [1, 2],
+    "independent": null
+  }
+]
